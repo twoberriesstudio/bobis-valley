@@ -1,224 +1,158 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8"/>
-    <title>Bobi's Valley – Il gioco delle bacche e dei Bobis</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="description" content="Bobi's Valley: crea il tuo personaggio, raccogli bacche e legna, vendi al Mercante e colleziona tutti i Bobis. Gioca subito dal browser.">
-    <meta name="theme-color" content="#3f8f2a">
-
-    <!-- Font: Lilita One per i titoli, Nunito per i testi -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="styleBobisValley1.css">
-    <script src="scriptBobisValley1.js" defer></script>
-    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<meta charset="UTF-8"/>
+<title>Bobi's Valley – Il gioco delle bacche e dei Bobis</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Bobi's Valley v3.0: crea il tuo personaggio, raccogli bacche, legna e fiori, vendi al Mercante, costruisci la tua casa, completa le missioni, colleziona tutti i Bobis, e gioca online con gli amici">
+<meta name="theme-color" content="#0b0d27">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Lilita+One&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styleBobisValley1.css">
+<script src="logoParticles.js" defer></script>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script>document.documentElement.classList.add('pr');setTimeout(function(){document.documentElement.classList.remove('pr')},9000);</script>
+<script>document.documentElement.classList.add('js');</script>
+<script src="scriptBobisValley1.js" defer></script>
 </head>
-<body>
+<body class="home">
+<!-- Link fisso al sito di Two Berries Studio -->
+<a class="tbs-badge glass" href="https://bobisvalley2026-png.github.io/two-berries-studio/" data-tbs-link target="_blank" rel="noopener" aria-label="Two Berries Studio, vai al sito dello studio">
+<img src="logo-bacche.png" width="415" height="385" alt="">
+<span>TWO BERRIES STUDIO</span>
+</a>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
 
-    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+<!-- ============ HEADER + NAVBAR ============ -->
+<header class="site-header glass" id="top">
+<div class="header-inner">
+<a class="brand" href="index.html" aria-label="Bobi's Valley, torna alla home">
+<img class="brand-berry" src="bobi-brie.png" alt="" width="38" height="38">
+<span class="brand-name">Bobi's Valley</span>
+</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+<nav class="navbar" id="menu" aria-label="Navigazione principale">
+<a href="index.html" aria-current="page">Home</a>
+<a href="tutorial.html">Tutorial</a>
+<a href="bugReporting.html" data-soon>Bug Reporting</a>
+<a href="download.html" data-soon>Download</a>
+<div class="has-sub">
+<a href="socialMedia.html">Social Media</a>
+<button class="sub-toggle" type="button" aria-expanded="false" aria-label="Mostra i social">▾</button>
+<ul class="submenu glass">
+<li><a href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">📸 Instagram</a></li>
+<li><a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">🎵 TikTok</a></li>
+</ul>
+</div>
+</nav>
+</div>
+</header>
 
-    <!-- ============ HEADER + NAVBAR ============ -->
-    <header class="site-header glass" id="top">
-        <div class="header-inner">
-            <a class="brand" href="index.html" aria-label="Bobi's Valley, torna alla home">
-                <span class="brand-berry" aria-hidden="true">🫐</span>
-                <span class="brand-name">Bobi's Valley</span>
-            </a>
-            <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
-            <nav class="navbar" id="menu" aria-label="Navigazione principale">
-                <a href="index.html" aria-current="page">Home</a>
-                <a href="about.html" data-soon>About</a>
-                <a href="bugReporting.html" data-soon>Bug Reporting</a>
-                <a href="download.html" data-soon>Download</a>
-                <div class="has-sub">
-                    <a href="socialMedia.html">Social Media</a>
-                    <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Mostra i social">▾</button>
-                    <ul class="submenu glass">
-                        <li><a href="https://www.instagram.com/two_berries_studio/" target="_blank" rel="noopener">📸 Instagram</a></li>
-                        <li><a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" data-soon target="_blank" rel="noopener">🎵 TikTok</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
-    </header>
+<main id="contenuto">
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="titolo-hero">
+<div class="stars" aria-hidden="true"></div>
+<span class="moon" aria-hidden="true"></span>
+<div class="hero-inner">
+<div class="hero-copy">
+<p class="badge">Versione 3.0 · ancora in sviluppo</p>
+<h1 id="titolo-hero" class="sticker"><span>La valle</span><span>dei <em class="hl" style="font-style:normal">Bobis</em></span><span>ti aspetta</span></h1>
+<p class="lead">Una valle tranquilla, bacche da raccogliere e tanti piccoli Bobis da conoscere. Crea il tuo personaggio e inizia a giocare subito dal browser.</p>
+<div class="cta-row">
+<a class="btn verde" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a>
+<a class="btn" href="tutorial.html#bobis">Conosci i Bobis</a>
+</div>
+<ul class="hero-chips" aria-label="In breve"><li>🌐 Nel browser</li><li>👥 Multiplayer online</li><li>🫐 15 Bobis da collezionare</li></ul>
+</div>
+<div class="hero-art">
+<img class="berry b1" src="logo-bacche.png" alt="" aria-hidden="true">
+<img class="berry b2" src="logo-bacche.png" alt="" aria-hidden="true">
+<img class="berry b3" src="logo-bacche.png" alt="" aria-hidden="true">
+<img class="berry b4" src="logo-bacche.png" alt="" aria-hidden="true">
+<div class="hero-float">
+<!-- Il logo contiene già il nome del gioco -->
+<img class="hero-logo" src="processed_sfondo.png" width="568" height="310" alt="Logo di Bobi's Valley: la Pentola, il Brie e la bottiglia di vino sotto l'insegna di legno">
+</div>
+</div>
+</div>
+<svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="hb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a8a"/><stop offset="1" stop-color="#0d1236"/></linearGradient>
+<linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f8a55"/><stop offset=".55" stop-color="#0d3b33"/><stop offset="1" stop-color="#070918"/></linearGradient></defs>
+<path class="hill-back" d="M0,120 C240,40 420,40 640,100 C860,160 1100,40 1440,90 L1440,220 L0,220 Z"/>
+<path class="hill-front" d="M0,170 C260,110 520,110 760,160 C1000,210 1200,130 1440,160 L1440,220 L0,220 Z"/>
+</svg>
+</section>
 
-    <main id="contenuto">
+<!-- ============ IL GIOCO ============ -->
+<section class="section" id="gioco" aria-labelledby="titolo-gioco">
+<div class="container">
+<p class="kicker">Il gioco</p>
+<h2 id="titolo-gioco" class="sr-only">Bobi's Valley</h2>
+<p class="scrub">Una valle colorata, tanti piccoli Bobis da collezionare e la libertà di costruire il tuo angolo di mondo. Bobi's Valley è un gioco 3D che gira direttamente nel browser, senza installare nulla.</p>
+<div class="gioco-grid">
+<div class="reveal">
+<p class="lead">Crea il tuo personaggio, raccogli bacche e legna, vendi al Mercante, apri il tuo negozio di fiori e fai crescere la valle un pezzo alla volta. Puoi giocare da solo oppure online con i tuoi amici, condividendo livelli, risorse e costruzioni.</p>
+<div class="cta-row"><a class="btn verde" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a></div>
+</div>
+<aside class="controls glass reveal" aria-label="Controlli di gioco">
+<h3>Come si gioca</h3>
+<div class="ctrl"><div class="keys" aria-hidden="true"><span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span></div><p><b>Muoviti</b>WASD o frecce da tastiera, joystick su telefono</p></div>
+<div class="ctrl"><div class="keys" aria-hidden="true"><span class="key wide">Spazio</span></div><p><b>Salta</b>barra spaziatrice o pulsante Salta</p></div>
+<div class="ctrl"><div class="keys" aria-hidden="true"><span class="key">↻</span></div><p><b>Ruota la visuale</b>trascina con il mouse o col dito</p></div>
+<div class="ctrl"><div class="keys" aria-hidden="true"><span class="key wide">Shift</span></div><p><b>Corri</b>tieni premuto Shift (o attiva Corsa su telefono)</p></div>
+<div class="ctrl"><div class="keys" aria-hidden="true"><span class="key">E</span></div><p><b>Interagisci</b>tasto E (raccogli, parla, pesca, entra in casa)</p></div>
+</aside>
+</div>
+</div>
+</section>
 
-        <!-- ============ HERO ============ -->
-        <section class="hero" aria-labelledby="titolo-hero">
-            <!-- bacche che fluttuano (decorative) -->
-            <span class="berry b1" aria-hidden="true">🫐</span>
-            <span class="berry b2" aria-hidden="true">🫐</span>
-            <span class="berry b3" aria-hidden="true">🫐</span>
-            <span class="berry b4" aria-hidden="true">🍃</span>
+<!-- ============ COSA C'È NELLA v3.0 ============ -->
+<section class="section" id="novita" aria-labelledby="titolo-novita">
+<div class="container">
+<p class="badge">Versione 3.0 · Still in Development</p>
+<h2 id="titolo-novita">Cosa puoi fare</h2>
+<div class="bento">
+<article class="tile t1 reveal">
+<span class="ti" aria-hidden="true">📖</span>
+<h3>Il Diario dei Bobis</h3>
+<p>Ogni Bobi che incontri finisce nel diario. Al livello giusto puoi scegliere il tuo primo Bobi e iniziare la collezione. Oltre ai Bobi della valle, nella versione 2.6.1 trovi i 5 Bobi dolci di CandyLand e il leggendario <strong>Bane</strong>.</p>
+<div class="pile" aria-hidden="true"><img src="bobi-bolli.png" alt=""><img src="bobi-brie.png" alt=""><img src="bobi-bruli.png" alt=""></div>
+</article>
+<article class="tile t2 reveal"><span class="ti" aria-hidden="true">🫐</span><h3>Bacche e Fiori</h3><p>Raccoglili in giro per la valle: più raccogli, più sali di livello.</p></article>
+<article class="tile t3 reveal"><span class="ti" aria-hidden="true">🪵</span><h3>Legna e Costruzioni</h3><p>Taglia gli alberi per ottenere legna con cui costruire la tua casa, il tuo negozio e le case dei Bobis.</p></article>
+<article class="tile t4 reveal"><span class="ti" aria-hidden="true">🛶</span><h3>Il Mercante e i Clienti</h3><p>Il mercante compra le tue bacche e ti paga in euro. I clienti arrivano in barca per comprare i fiori del tuo negozio.</p></article>
+<article class="tile t5 reveal"><span class="ti" aria-hidden="true">🎵</span><h3>Musica e volume</h3><p>Regola musica, volume e qualità grafica dalle impostazioni.</p></article>
+<article class="tile t6 reveal"><span class="ti" aria-hidden="true">🌐</span><h3>Multiplayer online</h3><p>Crea una stanza con un codice a 5 cifre e invitala agli amici: giocate sulla stessa isola, con livelli e costruzioni in comune.</p></article>
+<article class="tile t7 reveal"><span class="ti" aria-hidden="true">🍭</span><h3>Bobi's CandyLand <span class="v">(v2.6)</span></h3><p>Dal livello 50 prendi l'autobus magico vicino al laghetto e vola a CandyLand: missioni con CandyCane, il CandyBoss, la Spada Magica Caramellosa e la città di marzapane.</p>
+<span class="candy c1" aria-hidden="true">🍬</span><span class="candy c2" aria-hidden="true">🍬</span></article>
+</div>
+</div>
+</section>
 
-            <div class="hero-inner">
-                <!-- Il logo contiene già il nome: l'h1 resta per motori di ricerca e screen reader -->
-                <h1 id="titolo-hero" class="sr-only">Bobi's Valley</h1>
-                <img class="hero-logo" src="processed_sfondo.png" width="568" height="310"
-                     alt="Logo di Bobi's Valley: la Pentola, il Brie e la bottiglia di vino sotto l'insegna di legno">
-                <p class="badge">Versione 2.1 · ancora in sviluppo</p>
-                <p class="lead">Una valle tranquilla, bacche da raccogliere e tanti piccoli Bobis da conoscere. Crea il tuo personaggio e inizia a giocare subito dal browser.</p>
-                <div class="cta-row center">
-                    <a class="btn btn-primary" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a>
-                    <a class="btn btn-ghost" href="#bobis">Conosci i Bobis</a>
-                </div>
-            </div>
+<!-- ============ CTA FINALE ============ -->
+<section class="section" aria-labelledby="titolo-cta">
+<div class="container">
+<div class="final reveal">
+<img class="peek l" src="bobi-bobisole.png" alt="" aria-hidden="true">
+<img class="peek r" src="bobi-bosa.png" alt="" aria-hidden="true">
+<h2 id="titolo-cta" class="sticker">La valle ti aspetta</h2>
+<p class="lead">Non serve installare niente: apri il gioco e crea il tuo personaggio.</p>
+<div class="cta-row center"><a class="btn verde" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a><a class="btn" href="tutorial.html">Leggi il tutorial</a></div>
+</div>
+</div>
+</section>
+</main>
 
-            <!-- colline in primo piano -->
-            <svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-                <path class="hill-back"  d="M0,120 C240,40 420,40 640,100 C860,160 1100,40 1440,90 L1440,220 L0,220 Z"/>
-                <path class="hill-front" d="M0,170 C260,110 520,110 760,160 C1000,210 1200,130 1440,160 L1440,220 L0,220 Z"/>
-            </svg>
-        </section>
-
-        <!-- ============ IL GIOCO ============ -->
-        <section class="section" id="gioco" aria-labelledby="titolo-gioco">
-            <div class="container">
-                <div class="principle reveal">
-                    <h2 id="titolo-gioco">titolo</h2>
-                    <p>descrizione...</p>
-                    <p>presentazione...</p>
-                </div>
-
-                <aside class="card reveal" aria-label="Controlli di gioco">
-                    <h3>Come si gioca</h3>
-                    <ul class="card-list">
-                        <li><span aria-hidden="true">👆</span> <b>Salta:</b> clicca al momento giusto</li>
-                        <li><span aria-hidden="true">↻</span> <b>Ruota:</b> tasto R</li>
-                        <li><span aria-hidden="true">💨</span> <b>Scatta:</b> per muoverti più veloce</li>
-                        <li><span aria-hidden="true">💾</span> <b>Salva:</b> il tuo progresso resta nel gioco</li>
-                        <li><span aria-hidden="true">💾</span> <b>X:</b> xxx</li>
-                    </ul>
-                </aside>
-            </div>
-        </section>
-
-        <!-- ============ PERSONALIZZAZIONE ============ -->
-        <section class="section pers" id="personalizza" aria-labelledby="titolo-pers">
-            <div class="container narrow split">
-                <figure class="shot glass reveal">
-                    <img src="personalizzazione.png" width="829" height="818" alt="Schermata di personalizzazione: anteprima del personaggio, colori, disegno sulla maglia e acconciature" onerror="this.parentNode.classList.add('empty')">
-                    <figcaption>Il personalizzatore del personaggio</figcaption>
-                    <span class="spark s1" aria-hidden="true">✨</span><span class="spark s2" aria-hidden="true">🎨</span>
-                </figure>
-                <div class="reveal">
-                    <h2 id="titolo-pers">Rendi tuo il personaggio</h2>
-                    <p>Prima di entrare nella valle crei il tuo personaggio e lo fai diventare unico, con un&rsquo;anteprima che puoi ruotare.</p>
-                    <ul class="feat-list">
-                        <li><span aria-hidden="true">🎲</span> <span><b>Stile rapido:</b> femminile, maschile o casuale.</span></li>
-                        <li><span aria-hidden="true">🎨</span> <span><b>Colori ovunque,</b> con ruota e luminosità.</span></li>
-                        <li><span aria-hidden="true">✏️</span> <span><b>Disegna sulla maglia</b> con pennelli e gomma.</span></li>
-                        <li><span aria-hidden="true">✂️</span> <span><b>Capelli</b> per lei e per lui, dal caschetto ai ricci.</span></li>
-                        <li><span aria-hidden="true">🎭</span> <span><b>Anteprima animata:</b> camminata, corsa, salto, saluto, pesca&hellip;</span></li>
-                    </ul>
-                    <ul class="swatches" aria-label="Cosa puoi colorare"><li><i style="--s:#ffd1b8"></i>Pelle</li><li><i style="--s:#5b9b52"></i>Occhi</li><li><i style="--s:#6b4226"></i>Capelli</li><li><i style="--s:#bd8be6"></i>Maglia</li><li><i style="--s:#9a6fe0"></i>Pantaloni</li><li><i style="--s:#ff6b7a"></i>Scarpe</li><li><i style="--s:#9aa0a8"></i>Cappello</li><li><i style="--s:#ff7fb0"></i>Fiocchi</li><li><i style="--s:#8c5a30"></i>Borsa</li></ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ OPEN WORLD ============ -->
-        <section class="section world" id="open-world" aria-labelledby="titolo-world">
-            <span class="sun" aria-hidden="true"></span>
-            <span class="cloud c1" aria-hidden="true"></span><span class="cloud c2" aria-hidden="true"></span><span class="cloud c3" aria-hidden="true"></span>
-            <div class="container narrow">
-                <div class="world-card glass reveal">
-                    <h2 id="titolo-world">Open world: la valle è tutta tua</h2>
-                    <p>Niente percorsi obbligati: ti muovi liberamente per la valle, raccogli bacche e legna, vendi al Mercante e costruisci come preferisci. Case extra e negozio si possono spostare o rimuovere quando vuoi.</p>
-                    <ul class="chips">
-                        <li>🧭 Esplora dove vuoi</li><li>🫐 Raccogli bacche e legna</li><li>🛶 Vendi al Mercante</li><li>🏡 Costruisci e sposta</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="scene" aria-hidden="true">
-                <svg viewBox="0 0 1440 220" preserveAspectRatio="none">
-                    <path class="hill-back"  d="M0,120 C240,40 420,40 640,100 C860,160 1100,40 1440,90 L1440,220 L0,220 Z"/>
-                    <path class="hill-front" d="M0,170 C260,110 520,110 760,160 C1000,210 1200,130 1440,160 L1440,220 L0,220 Z"/>
-                </svg>
-                <span class="prop p1">🌳</span><span class="prop p2">🏡</span><span class="prop p3">🫐</span><span class="prop p4">🌳</span><span class="prop p5">🪵</span>
-            </div>
-        </section>
-
-        <!-- ============ I BOBIS (carosello) ============ -->
-        <section class="section section-wood bobis-sec" id="bobis" aria-labelledby="titolo-bobis">
-            <div class="aura" aria-hidden="true"></div>
-            <div class="container narrow">
-                <h2 id="titolo-bobis">Conosci i Bobis</h2>
-                <p class="section-lead">testo</p>
-            </div>
-
-            <div class="carousel" id="carousel" role="region" aria-roledescription="carosello" aria-label="I Bobis">
-                <div class="stage" id="stage" tabindex="0" aria-label="Trascina o usa le frecce per scorrere i Bobis"></div>
-                <div class="car-ui">
-                    <button class="car-btn glass" id="prev" type="button" aria-label="Bobi precedente">‹</button>
-                    <div class="dots" id="dots"></div>
-                    <button class="car-btn glass" id="next" type="button" aria-label="Bobi successivo">›</button>
-                </div>
-                <p class="sr-only" id="live" aria-live="polite"></p>
-            </div>
-        </section>
-
-        <!-- ============ COSA C'È NELLA v0.5 ============ -->
-        <section class="section" id="novita" aria-labelledby="titolo-novita">
-            <div class="container narrow">
-                <h2 id="titolo-novita">Cosa puoi fare (Still in development)</h2>
-
-                <div class="bento">
-                    <article class="tile tile-big reveal">
-                        <span class="tile-ico ico-book" aria-hidden="true"><i>📖</i></span>
-                        <h3>Il Diario dei Bobis</h3>
-                        <p>Ogni Bobi che incontri finisce nel diario. Al livello giusto puoi scegliere il tuo primo Bobi e iniziare la collezione.</p>
-                    </article>
-
-                    <article class="tile reveal">
-                        <span class="tile-ico ico-berry" aria-hidden="true"><i>🫐</i></span>
-                        <h3>Bacche</h3>
-                        <p>Raccoglile in giro per la valle.</p>
-                    </article>
-
-                    <article class="tile reveal">
-                        <span class="tile-ico ico-wood" aria-hidden="true"><i>🪵</i></span>
-                        <h3>Legna</h3>
-                        <p>Una risorsa in più da raccogliere.</p>
-                    </article>
-
-                    <article class="tile tile-wine reveal">
-                        <span class="tile-ico ico-boat" aria-hidden="true"><i>🛶</i></span>
-                        <h3>Il Mercante</h3>
-                        <p>Vende tutte le bacche con un solo tocco e ti paga in euro.</p>
-                    </article>
-
-                    <article class="tile reveal">
-                        <span class="tile-ico ico-music" aria-hidden="true"><i>🎵</i></span>
-                        <h3>Musica e volume</h3>
-                        <p>Regola tutto dalle impostazioni.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ CTA FINALE ============ -->
-        <section class="section cta-final" aria-labelledby="titolo-cta">
-            <div class="container narrow cta-box reveal">
-                <h2 id="titolo-cta">La valle ti aspetta</h2>
-                <p>Non serve installare niente: apri il gioco e crea il tuo personaggio.</p>
-                <div class="cta-row center">
-                    <a class="btn btn-primary" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a>
-                    <a class="btn btn-ghost-dark" href="bugReporting.html" data-soon>Segnala un bug</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ============ FOOTER ============ -->
-    <footer>
-        <p>&copy; <span id="anno">2026</span> Bobi's Valley</p>
-        <p>Gianluca \ Vanessa</p>
-        <p><a href="#" data-soon>Privacy</a> | <a href="#" data-soon>Contatti</a> | <a href="https://www.instagram.com/two_berries_studio/" target="_blank" rel="noopener">Instagram</a> | <a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">TikTok</a></p>
-    </footer>
-
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+<div class="footer-in">
+<div class="footer-top">
+<a class="marchio" href="index.html"><img src="logo-bacche.png" alt="">Two Berries Studio - Bobi's Valley</a>
+<nav aria-label="Link del footer"><a href="#" data-soon>Privacy</a><a href="#" data-soon>Contatti</a><a href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@two_berries_studio?_r=1&amp;_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">TikTok</a></nav>
+</div>
+<div class="footer-row"><p>&copy; <span id="anno">2026</span> Two Berries Studio</p><p>Gianluca \ Vanessa</p></div>
+</div>
+</footer>
 </body>
 </html>

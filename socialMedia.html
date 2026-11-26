@@ -1,59 +1,158 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8"/>
-    <title>Social Media – Bobi's Valley</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styleBobisValley1.css">
-    <script src="scriptBobisValley1.js" defer></script>
+<meta charset="UTF-8"/>
+<title>Social Media – Bobi's Valley</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Seguici su Instagram e TikTok: novità, nuovi Bobis e curiosità su Bobi's Valley.">
+<meta name="theme-color" content="#0b0d27">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Lilita+One&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styleBobisValley1.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="scriptBobisValley1.js" defer></script>
 </head>
 <body>
-    <header class="site-header glass" id="top">
-        <div class="header-inner">
-            <a class="brand" href="index.html" aria-label="Bobi's Valley, torna alla home">
-                <span class="brand-berry" aria-hidden="true">🫐</span>
-                <span class="brand-name">Bobi's Valley</span>
-            </a>
-            <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
-            <nav class="navbar" id="menu" aria-label="Navigazione principale">
-                <a href="index.html">Home</a>
-                <a href="about.html" data-soon>About</a>
-                <a href="bugReporting.html" data-soon>Bug Reporting</a>
-                <a href="download.html" data-soon>Download</a>
-                <div class="has-sub">
-                    <a href="socialMedia.html" aria-current="page">Social Media</a>
-                    <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Mostra i social">▾</button>
-                    <ul class="submenu glass">
-                        <li><a href="https://www.instagram.com/two_berries_studio/" target="_blank" rel="noopener">📸 Instagram</a></li>
-                        <li><a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">🎵 TikTok</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
-    </header>
+<!-- Link fisso al sito di Two Berries Studio -->
+<a class="tbs-badge glass" href="https://bobisvalley2026-png.github.io/two-berries-studio/" data-tbs-link target="_blank" rel="noopener" aria-label="Two Berries Studio, vai al sito dello studio">
+<img src="logo-bacche.png" width="415" height="385" alt="">
+<span>TWO BERRIES STUDIO</span>
+</a>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
 
-    <main class="page" id="contenuto">
-        <section class="section">
-            <div class="container">
-                <div class="principle">
-                    <h3>Seguici</h3>
-                    <p>Novità, nuovi Bobis e aggiornamenti del gioco arrivano prima sui nostri canali.</p>
-                    <div class="cta-row">
-                        <a class="btn btn-primary" href="https://www.instagram.com/two_berries_studio/" target="_blank" rel="noopener">Instagram</a>
-                        <a class="btn btn-primary" href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">TikTok</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+<!-- ============ HEADER + NAVBAR ============ -->
+<header class="site-header glass" id="top">
+<div class="header-inner">
+<a class="brand" href="index.html" aria-label="Bobi's Valley, torna alla home">
+<img class="brand-berry" src="bobi-brie.png" alt="" width="38" height="38">
+<span class="brand-name">Bobi's Valley</span>
+</a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+<nav class="navbar" id="menu" aria-label="Navigazione principale">
+<a href="index.html">Home</a>
+<a href="tutorial.html">Tutorial</a>
+<a href="bugReporting.html" data-soon>Bug Reporting</a>
+<a href="download.html" data-soon>Download</a>
+<div class="has-sub">
+<a href="socialMedia.html" aria-current="page">Social Media</a>
+<button class="sub-toggle" type="button" aria-expanded="false" aria-label="Mostra i social">▾</button>
+<ul class="submenu glass">
+<li><a href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">📸 Instagram</a></li>
+<li><a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">🎵 TikTok</a></li>
+</ul>
+</div>
+</nav>
+</div>
+</header>
 
-    <footer>
-        <p>&copy; <span id="anno">2026</span> Bobi's Valley</p>
-        <p>Gianluca \ Vanessa</p>
-        <p><a href="#" data-soon>Privacy</a> | <a href="#" data-soon>Contatti</a> | <a href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">Instagram</a> | <a href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">TikTok</a></p>
-    </footer>
+<main class="page sm-page" id="contenuto" style="padding-top:0">
+
+<!-- ============ HERO ============ -->
+<section class="sm-hero" aria-labelledby="sm-titolo">
+<div class="stars" aria-hidden="true"></div>
+<div class="sparkle-layer" aria-hidden="true"></div>
+<span class="fl f1" aria-hidden="true"></span><span class="fl f2" aria-hidden="true"></span><span class="fl f3" aria-hidden="true"></span><span class="fl f4" aria-hidden="true"></span><span class="fl f5" aria-hidden="true"></span><span class="fl f6" aria-hidden="true"></span>
+<span class="moon" aria-hidden="true"></span>
+<div class="sm-hero-inner">
+<p class="kicker">Social Media</p>
+<h1 id="sm-titolo" class="sm-title sticker"><span>Seguici</span> <span>nella</span> <span class="hl">valle!</span></h1>
+<p class="lead">Novità, nuovi Bobis e curiosità sul gioco arrivano prima qui. Scegli il tuo canale e porta con te un pezzetto di valle.</p>
+<div class="cta-row center">
+<a class="btn" href="#canali">Scegli dove seguirci</a>
+<a class="btn rosso" href="#studio">Chi lo fa?</a>
+</div>
+</div>
+<svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="hb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a8a"/><stop offset="1" stop-color="#0d1236"/></linearGradient>
+<linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f8a55"/><stop offset=".55" stop-color="#0d3b33"/><stop offset="1" stop-color="#070918"/></linearGradient></defs>
+<path class="hill-back" d="M0,120 C240,40 420,40 640,100 C860,160 1100,40 1440,90 L1440,220 L0,220 Z"/>
+<path class="hill-front" d="M0,170 C260,110 520,110 760,160 C1000,210 1200,130 1440,160 L1440,220 L0,220 Z"/>
+</svg>
+</section>
+
+<!-- ============ CANALI ============ -->
+<section class="section" id="canali" aria-labelledby="sm-canali-t">
+<div class="sm-wrap">
+<h2 id="sm-canali-t" class="sm-h2 reveal">Trovaci qui</h2>
+<div class="sm-cards">
+
+<article class="sm-card sm-ig reveal" data-tilt>
+<span class="sm-sticker" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg>
+</span>
+<p class="sm-plat">Instagram</p>
+<h3 class="sm-handle">@bobisvalley</h3>
+<p>Foto, anteprime e aggiornamenti: il posto giusto per non perderti nemmeno un Bobi.</p>
+<ul class="sm-tags"><li>📸 Anteprime</li><li>🫐 Nuovi Bobis</li><li>🗓️ Aggiornamenti</li></ul>
+<div class="sm-actions">
+<a class="btn" href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">Seguici su Instagram</a>
+<button class="sm-copy" type="button" data-copy="@bobisvalley" aria-label="Copia @bobisvalley">Copia</button>
+</div>
+</article>
+
+<article class="sm-card sm-tt reveal" data-tilt>
+<span class="sm-sticker" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.47V9.67a5.7 5.7 0 0 0-.8-.06A5.7 5.7 0 0 0 4.17 15.3 5.7 5.7 0 0 0 9.86 21a5.7 5.7 0 0 0 5.69-5.7V9.01a7.35 7.35 0 0 0 4.28 1.37V7.3a4.3 4.3 0 0 1-3.23-1.48z"/></svg>
+</span>
+<p class="sm-plat">TikTok</p>
+<h3 class="sm-handle">@two_berries_studio</h3>
+<p>Video dal gioco, curiosità e dietro le quinte dello studio. Breve, colorato e con tanti Bobis.</p>
+<ul class="sm-tags"><li>🎬 Video</li><li>🛠️ Dietro le quinte</li><li>😄 Curiosità</li></ul>
+<div class="sm-actions">
+<a class="btn" href="https://www.tiktok.com/@two_berries_studio?_r=1&_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">Seguici su TikTok</a>
+<button class="sm-copy" type="button" data-copy="@two_berries_studio" aria-label="Copia @two_berries_studio">Copia</button>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="sm-strip reveal" aria-label="I Bobis ti aspettano">
+<p class="sm-strip-t">I Bobis ti aspettano</p>
+<div class="sm-marquee">
+<ul class="sm-track"><li><img src="bobi-brie.png" alt="Brie" loading="lazy" draggable="false"><b>Brie</b></li><li><img src="bobi-bruli.png" alt="Bruli" loading="lazy" draggable="false"><b>Bruli</b></li><li><img src="bobi-bolli.png" alt="Bolli" loading="lazy" draggable="false"><b>Bolli</b></li><li><img src="bobi-bobish.png" alt="Bobish" loading="lazy" draggable="false"><b>Bobish</b></li><li><img src="bobi-balga.png" alt="Balga" loading="lazy" draggable="false"><b>Balga</b></li><li><img src="bobi-bobella.png" alt="Bobella" loading="lazy" draggable="false"><b>Bobella</b></li><li><img src="bobi-biana.png" alt="Biana" loading="lazy" draggable="false"><b>Biana</b></li><li><img src="bobi-bobisole.png" alt="Bobisole" loading="lazy" draggable="false"><b>Bobisole</b></li><li><img src="bobi-bosa.png" alt="Bosa" loading="lazy" draggable="false"><b>Bosa</b></li><li><img src="bobi-bobizia.png" alt="Bobizia" loading="lazy" draggable="false"><b>Bobizia</b></li><li><img src="bobi-bummy.png" alt="Bummy" loading="lazy" draggable="false"><b>Bummy</b></li><li><img src="bobi-besh.png" alt="Besh" loading="lazy" draggable="false"><b>Besh</b></li><li><img src="bobi-balatina.png" alt="Balatina" loading="lazy" draggable="false"><b>Balatina</b></li><li><img src="bobi-borsi.png" alt="Borsi" loading="lazy" draggable="false"><b>Borsi</b></li><li><img src="bobi-bane.png" alt="Bane" loading="lazy" draggable="false"><b>Bane</b></li></ul>
+<ul class="sm-track" aria-hidden="true"><li><img src="bobi-brie.png" alt="" loading="lazy" draggable="false"><b>Brie</b></li><li><img src="bobi-bruli.png" alt="" loading="lazy" draggable="false"><b>Bruli</b></li><li><img src="bobi-bolli.png" alt="" loading="lazy" draggable="false"><b>Bolli</b></li><li><img src="bobi-bobish.png" alt="" loading="lazy" draggable="false"><b>Bobish</b></li><li><img src="bobi-balga.png" alt="" loading="lazy" draggable="false"><b>Balga</b></li><li><img src="bobi-bobella.png" alt="" loading="lazy" draggable="false"><b>Bobella</b></li><li><img src="bobi-biana.png" alt="" loading="lazy" draggable="false"><b>Biana</b></li><li><img src="bobi-bobisole.png" alt="" loading="lazy" draggable="false"><b>Bobisole</b></li><li><img src="bobi-bosa.png" alt="" loading="lazy" draggable="false"><b>Bosa</b></li><li><img src="bobi-bobizia.png" alt="" loading="lazy" draggable="false"><b>Bobizia</b></li><li><img src="bobi-bummy.png" alt="" loading="lazy" draggable="false"><b>Bummy</b></li><li><img src="bobi-besh.png" alt="" loading="lazy" draggable="false"><b>Besh</b></li><li><img src="bobi-balatina.png" alt="" loading="lazy" draggable="false"><b>Balatina</b></li><li><img src="bobi-borsi.png" alt="" loading="lazy" draggable="false"><b>Borsi</b></li><li><img src="bobi-bane.png" alt="" loading="lazy" draggable="false"><b>Bane</b></li></ul>
+</div>
+</section>
+
+<!-- ============ TWO BERRIES STUDIO ============ -->
+<section class="section" id="studio" aria-labelledby="sm-studio-t">
+<div class="sm-wrap">
+<div class="sm-studio reveal">
+<img class="sm-studio-logo" src="logo-bacche.png" width="415" height="385" alt="">
+<div class="sm-studio-txt">
+<p class="kicker">Dietro al gioco</p>
+<h2 id="sm-studio-t">Bobi's Valley è un gioco di Two Berries Studio</h2>
+<p>Siamo uno studio indipendente di videogiochi e merch. Nel nostro sito trovi tutti i progetti, la nostra felpa e le ultime novità.</p>
+<a class="btn" href="https://bobisvalley2026-png.github.io/two-berries-studio/" data-tbs-link target="_blank" rel="noopener">Vai al sito di Two Berries Studio</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ CTA FINALE ============ -->
+<section class="section reveal">
+<div class="sm-wrap center">
+<h2 class="sm-h2">Pronto a entrare nella valle?</h2>
+<div class="cta-row center">
+<a class="btn verde" href="https://bobisvalleyyy.netlify.app/" target="_blank" rel="noopener">Gioca ora</a>
+<a class="btn" href="index.html">Torna alla home</a>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+<div class="footer-in">
+<div class="footer-top">
+<a class="marchio" href="index.html"><img src="logo-bacche.png" alt="">Two Berries Studio - Bobi's Valley</a>
+<nav aria-label="Link del footer"><a href="#" data-soon>Privacy</a><a href="#" data-soon>Contatti</a><a href="https://www.instagram.com/bobisvalley/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@two_berries_studio?_r=1&amp;_t=ZN-9BIfDu1Xidi" target="_blank" rel="noopener">TikTok</a></nav>
+</div>
+<div class="footer-row"><p>&copy; <span id="anno">2026</span> Two Berries Studio</p><p>Gianluca \ Vanessa</p></div>
+</div>
+</footer>
 </body>
 </html>
